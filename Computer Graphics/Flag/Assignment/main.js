@@ -2,11 +2,11 @@ const BLUE = '#024FA2';
 const RED = '#ED1C27';
 
 const canvas = document.getElementById('canvas');
-const ctx = canvas.getContext("2d");
+const ctx = canvas.getContext("2d", { willReadFrequently: true });
 
 const width_fraction = Math.floor(canvas.width / 33);
-const width = Math.floor(width_fraction * 33);
-const height = Math.floor(width_fraction * 20);
+const width = width_fraction * 33;
+const height = width_fraction * 20;
 
 function drawCircleBresenham(xc, yc, r) {
   xc = Math.round(xc); yc = Math.round(yc);
